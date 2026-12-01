@@ -48,3 +48,16 @@ def isseen(N): return [False] * N                       # 訪問済みフラグ
 # MOD = 998244353
 # MOD = 1000000007
 # INF = 10 ** 18 + 1
+
+def main():
+    s = input()
+    ans = []
+    for ch in s:
+        if ch == "B":
+            if ans:
+                ans.pop()
+        else:
+            ans.append(ch)
+    print("".join(ans))
+
+main()

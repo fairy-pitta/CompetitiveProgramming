@@ -48,3 +48,16 @@ def isseen(N): return [False] * N                       # 訪問済みフラグ
 # MOD = 998244353
 # MOD = 1000000007
 # INF = 10 ** 18 + 1
+
+def main():
+    S, T = input().split()
+    n = len(S)
+    # S を w 文字ずつ区切り、長さ c 以上の各部分の c 文字目を連結して T になるか全探索
+    for w in range(1, n):
+        for c in range(1, w + 1):
+            if S[c - 1::w] == T:
+                print("Yes")
+                return
+    print("No")
+
+main()

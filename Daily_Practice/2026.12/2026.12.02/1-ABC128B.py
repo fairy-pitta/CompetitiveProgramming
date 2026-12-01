@@ -48,3 +48,19 @@ def isseen(N): return [False] * N                       # 訪問済みフラグ
 # MOD = 998244353
 # MOD = 1000000007
 # INF = 10 ** 18 + 1
+
+def main():
+    N = int(input())
+    d = []
+    for i in range(1, N+1):
+        s, p = map(str, input().split())
+        d.append([s, -int(p), i])  # 市名昇順 → 点数降順
+
+    d = sorted(d)
+
+    for j in range(len(d)):
+        print(d[j][2])
+
+    return 
+
+main()
